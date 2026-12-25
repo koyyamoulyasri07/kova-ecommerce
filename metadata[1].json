@@ -1,0 +1,6 @@
+{
+  "name": "KOVA – Modern Objects & Essentials",
+  "description": "Full-stack e-commerce storefront for precision audio, minimalist footwear, timepieces, travel carry, and architectural lighting with checkout, accounts, and admin analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
